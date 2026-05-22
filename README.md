@@ -1,8 +1,6 @@
 
 # RoboParadigm — Project Notes & Edit Guide
 
-This repository is a small React (Vite) site for the RoboParadigm project. The site is intentionally minimal and uses a dark, futuristic theme. This README explains where to change text, styles, and where to add images and 3D/models.
-
 Quick start
 
 ```bash
